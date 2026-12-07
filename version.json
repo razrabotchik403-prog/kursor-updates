@@ -1,6 +1,6 @@
 {
   "min_version_code": 1,
-  "latest_version_code": 1,
+  "latest_version_code": 1.1,
   "update_url": "https://example.com/kursor.apk",
   "message": "Доступна новая версия KURSOR. Пожалуйста, обновите приложение."
 }
